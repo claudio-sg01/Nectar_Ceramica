@@ -1,0 +1,184 @@
+:root {
+  /* Familias de fuentes */
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-botones: "Montserrat", sans-serif;
+  --fuente-textos: "Lora", serif;
+  --fuente-parrafos: "Inter", sans-serif;
+
+  /* Paleta de colores */
+  --color-bg: #f3eee6; /* Crema / Lino */
+  --color-text: #6b4e47; /* Barro Oscuro */
+  --color-texts: #c8b6a6; /* Arena / Texto secundario */
+  --color-accent: #ddaa97; /* Melocotón / Terracota */
+  --color-accents: #cfb687; /* Dorado artesanal / Mostaza suave */
+  --color-extra: #1a1a1a; /* Negro neutro de alto contraste */
+  --color: #e0e0e0;
+  --color-btn: #6b3e2b;
+  --color-btn-hover: #4d2a1d;
+}
+
+:root {
+  /* Paleta de 5 colores - Néctar Cerámica */
+  --color-bg: #f3eee6;          /* 1. Fondo principal (Crema) */
+  --color-surface: #faf7f2;     /* 2. Tarjetas y contenedores claros */
+  --color-text: #6b4e47;        /* 3. Texto principal, encabezados y bordes */
+  --color-accent: #ddaa97;      /* 4. Acento cálido (Terracota) */
+  --color-accent-dark: #4d2a1d; /* 5. Acento oscuro / Hover de botones */
+}
+
+/* Tipografías y textos generales */
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  color: #1a1a1a;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+p {
+  font-family: var(--fuente-parrafos);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333333;
+  width: 90%;
+  text-align: justify;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 2.2vw, 2.2rem); /* Escala de manera fluida */
+  width: 95%;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  padding: 8px 16px;
+  width: 80%;
+  color: #4d2a1d;
+  background-color: #e7d6c6;
+  border-radius: 12px;
+}
+
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #79604c;
+  width: 100%;
+  height: 200px;
+}
+
+
+/* Estilo de los Enlaces */
+.legales {
+  font-family: var(--font-main);
+  color: #321413;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.legales:hover {
+  color: #ddaa97; /* Combina con el border-top del footer */
+}
+
+.nav-link {
+  font-family: var(--fuente-botones);
+  font-size: 15px;
+  font-weight: 500;
+  color: #321413;
+  text-decoration: none;
+  letter-spacing: 0.15em; /* Espaciado amplio como en la maqueta */
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.titulo-list {
+  font-family: var(--font-main);
+  font-size: 15px;
+  font-weight: 500;
+  color: #f3eee6;
+  text-decoration: none;
+  letter-spacing: 0.15em; /* Espaciado amplio como en la maqueta */
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+h3 {
+  color: #1a1a1a;
+}
+
+p {
+  font-family: var(--font-main);
+  color: #321413;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+}
+
+/* Columna Derecha: Tarjeta de contenido con fondo crema y bordes redondeados a la derecha */
+.hero-coment-grid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  background-color: var(--color-bg);
+  border-radius: 0 15px 15px 0;
+  padding: 60px 40px; /* Aumentamos el padding interno para que respire más */
+}
+
+/* Estilos del Botón */
+.btn-top {
+  background-color: var(--color-btn) ;
+  color: var(--color-bg);
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: var(--fuente-botones);
+  cursor: pointer;
+  border-radius: 30px;
+  transition:
+    background-color 0.4s ease,
+    transform 0.3s ease;
+}
+
+.btn-top:hover {
+  background-color: var(--color-btn-hover);
+  color: var(--color-bg);
+  transform: translateY(-2px);
+}
+
+.cards-container h1 {
+  text-align: center;
+  margin-bottom: 70px;
+  font-family: "Playfair Display", serif;
+  color: var(--color-text);
+}
+
+.card-btn {
+  font-family: var(--font-main);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  color: var(--color-text);
+  background-color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: var(--color-accent);
+  color: #ffffff;
+}

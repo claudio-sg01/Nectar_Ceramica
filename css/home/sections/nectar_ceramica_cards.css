@@ -1,0 +1,180 @@
+/* ==========================================================
+   1. CONTENEDORES GENERALES (Layout y Rejilla)
+   ========================================================== */
+.cards-section {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px 20px 70px 20px;
+  box-sizing: border-box;
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.cards-container h1 {
+  text-align: center;
+  margin-bottom: 70px;
+  font-family: "Playfair Display", serif;
+  color: var(--color-text);
+}
+.cards-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Permite que bajen si no caben en pantalla */
+  justify-content: center;
+  gap: 15px; /* Separación limpia entre tus tarjetas */
+  width: 100%;
+}
+
+/* ==========================================================
+   2. TARJETA BASE (Estructura y Dimensiones)
+   ========================================================== */
+.nectar-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 350px; /* Puedes ajustar el tamaño aquí */
+  height: 520px; /* Altura fija proporcional */
+  border-radius: 15px;
+  overflow: hidden; /* Corta todo lo que rebase los bordes */
+  box-shadow: 0 4px 15px rgba(107, 78, 71, 0.08);
+  cursor: pointer;
+}
+
+/* ==========================================================
+   3. EFECTOS VISUALES E INTERACTIVOS (Imágenes, Zoom y Overlays)
+   ========================================================== */
+.card-image-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.card-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease; /* Zoom suave de fondo */
+}
+
+/* Efecto zoom al hacer hover en la tarjeta */
+.nectar-card:hover .card-image-container img {
+  transform: scale(1.08);
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(107, 78, 71, 0.65); /* Tono barro oscuro translúcido */
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 2;
+}
+
+/* Aparece la capa oscura al hacer hover */
+.nectar-card:hover .card-overlay {
+  opacity: 1;
+}
+
+/* ==========================================================
+   4. CONTENIDO, TIPOGRAFÍA Y PIE DE TARJETA
+   ========================================================== */
+.card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Alinea los textos hacia abajo */
+  padding: 30px;
+  opacity: 0;
+  transform: translateY(15px); /* Efecto de desplazamiento inicial */
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+  z-index: 3;
+}
+
+/* Animación de entrada del contenido al hacer hover */
+.nectar-card:hover .card-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card-category {
+  font-family: var(--font-main);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  font-family: var(--fuente-botones);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #f3eee6;
+  margin-bottom: 20px;
+}
+
+/* Pie de tarjeta (Precio + Botón) */
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-price {
+  font-family: var(--font-main);
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.card-btn {
+  font-family: var(--font-main);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  color: var(--color-text);
+  background-color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: var(--color-accent);
+  color: #ffffff;
+}

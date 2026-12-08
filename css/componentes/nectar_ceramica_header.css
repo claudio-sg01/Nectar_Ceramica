@@ -1,0 +1,81 @@
+:root {
+  /* Familias de fuentes */
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-botones: "Montserrat", sans-serif;
+  --fuente-textos: "Lora", serif;
+  --fuente-parrafos: "Inter", sans-serif;
+
+  /* Paleta de colores */
+  --color-bg: #f3eee6; /* Crema / Lino */
+  --color-text: #6b4e47; /* Barro Oscuro */
+  --color-texts: #c8b6a6; /* Arena / Texto secundario */
+  --color-accent: #ddaa97; /* Melocotón / Terracota */
+  --color-accents: #cfb687; /* Dorado artesanal / Mostaza suave */
+  --color-extra: #1a1a1a; /* Negro neutro de alto contraste */
+  --color: #e0e0e0;
+  --color-btn: #6b3e2b;
+  --color-btn-hover: #4d2a1d;
+}
+
+
+/* *{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+} */
+
+/* Header fijo superior */
+.header-navbar {
+display: flex;
+background-color: var(--color-bg);
+border-bottom: 1px solid rgba(107, 78, 71, 0.12);
+padding: 12px 40px;
+width: 100%;
+}
+
+/* Contenedor Flexbox principal */
+.navbar {
+display: flex;
+align-items: center;
+width: 100%;
+max-width: 1300px;
+margin: 0 auto;
+}
+
+/* Grupos de enlaces a los lados */
+.nav-group {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 50px;
+flex: 0 0 auto;
+}
+
+/* Estilo de los Enlaces */
+.nav-link {
+font-family: var( --fuente-botones);
+font-size: 15px;
+font-weight: 500;
+color: var(--color-texts);
+text-decoration: none;
+letter-spacing: 0.15em; /* Espaciado amplio como en la maqueta */
+text-transform: uppercase;
+transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+color: var(--color-accent);
+}
+
+.nav-logo {
+display: flex;
+justify-content: flex-start;
+align-items: center;
+}
+
+.nav-logo img {
+height: 120px; /* Ajusta la altura según la imagen de tu logo */
+width: auto;
+object-fit: contain;
+border-radius: 50%;
+}

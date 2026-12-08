@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Importación de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- HOJA DE ESTILOS-->
+    <link rel="stylesheet" href="../../css/home/nectar_ceramica_tokens.css" />
+    <link rel="stylesheet" href="../../css/home/nectar_ceramica_home.css" />
+    <link
+      rel="stylesheet"
+      href="../../css/componentes/nectar_ceramica_header.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../css/componentes/nectar_ceramica_footer.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../css/home/sections/nectar_ceramica_hero.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="../../css/home/sections/nectar_ceramica_cards.css"
+    />
+    <title>Home</title>
+
+    <!-- COMPONENTES -->
+    <script
+      src="../../js/componentes/nectar_componentes_load_header.js"
+      defer
+    ></script>
+    <script
+      src="../../js/componentes/nectar_componentes_load_footer.js"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <div id="header-container"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-container">
+      <!-- Contenedor principal que une la imagen y la tarjeta de texto en una sola fila -->
+      <div class="hero-coment-container">
+        <!-- Columna Izquierda: Imagen con bordes redondeados a la izquierda -->
+        <div class="hero-grid">
+          <div class="hero-imagen">
+            <img
+              src="../../resources/nectar_taller.jpeg"
+              alt="Taller de Néctar Cerámica"
+              class="hero-img"
+            />
+          </div>
+        </div>
+        <!-- Columna Derecha: Textos y botones con fondo crema y bordes redondeados a la derecha -->
+        <div class="hero-coment-grid">
+          <div class="hero-coment-descripcion">
+            <h1>Donde Creas, Pintas, Y Das Vida a la Cerámica.</h1>
+            <hr />
+            <p>
+              Creemos que la cerámica es el lienzo perfecto para conectar con tu
+              creatividad. Por eso, en nuestra tienda online encontrarás una
+              propuesta completa para cada etapa de tu proceso artístico.
+            </p>
+            <h2>- Venta al mayoreo y menudeo. -</h2>
+            <!-- Usamos un <button> real o un enlace <a> en lugar de <submit> -->
+            <button type="submit" class="btn-top">Contáctanos</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CARDS-->
+    <section class="cards-section">
+      <div class="cards-container">
+        <h1>Cerámica hecha para encantar al corazón.</h1>
+        <div class="cards-grid">
+          <div class="nectar-card">
+            <!-- 1. Imagen de fondo -->
+            <div class="card-image-container">
+              <img
+                src="../../resources/nectar_taller.jpeg"
+                alt="Taza artesanal de barro"
+              />
+            </div>
+
+            <!-- 2. Capa oscura semitransparente (aparece en hover para mejorar la lectura del texto) -->
+            <div class="card-overlay"></div>
+
+            <!-- 3. Contenido (Texto y pie de tarjeta ocultos por defecto, visibles en hover) -->
+            <div class="card-content">
+              <span class="card-category">Taller</span>
+              <h3 class="card-title">Cerámica</h3>
+              <p class="card-description">
+                Cada una de nuestras piezas de cerámica está cuidadosamente
+                moldeada y horneada, lista para que la transformes en una obra
+                única. Ya sea para un proyecto personal, un taller creativo o
+                para abastecer tu propio negocio, elige tu silueta favorita y
+                dale vida con tus propios colores.
+              </p>
+            </div>
+          </div>
+
+          <div class="nectar-card">
+            <!-- 1. Imagen de fondo -->
+            <div class="card-image-container">
+              <img
+                src="../../resources/nectar_taller.jpeg"
+                alt="Taza artesanal de barro"
+              />
+            </div>
+
+            <!-- 2. Capa oscura semitransparente (aparece en hover para mejorar la lectura del texto) -->
+            <div class="card-overlay"></div>
+
+            <!-- 3. Contenido (Texto y pie de tarjeta ocultos por defecto, visibles en hover) -->
+            <div class="card-content">
+              <span class="card-category">Taller</span>
+              <h3 class="card-title">Pintura</h3>
+              <p class="card-description">
+                Encuentra la paleta perfecta para transformar tus piezas.
+                Contamos con una cuidada selección de pinturas de alta
+                pigmentación, excelente cobertura y secado óptimo. Desde tonos
+                pastel y vibrantes hasta acabados metálicos, elige los colores
+                ideales para dar personalidad a tus creaciones.
+              </p>
+            </div>
+          </div>
+
+          <div class="nectar-card">
+            <!-- 1. Imagen de fondo -->
+            <div class="card-image-container">
+              <img
+                src="../../resources/nectar_taller.jpeg"
+                alt="Taza artesanal de barro"
+              />
+            </div>
+
+            <!-- 2. Capa oscura semitransparente (aparece en hover para mejorar la lectura del texto) -->
+            <div class="card-overlay"></div>
+
+            <!-- 3. Contenido (Texto y pie de tarjeta ocultos por defecto, visibles en hover) -->
+            <div class="card-content">
+              <span class="card-category">Taller</span>
+              <h3 class="card-title">Accesorios</h3>
+              <p class="card-description">
+                El resultado de una gran pieza está en los detalles. Equipa tu
+                mesa de trabajo con nuestra línea de pinceles de precisión,
+                esponjas, godets, herramientas de texturizado y selladores. Todo
+                lo necesario para que pintar, delinear y proteger tus diseños
+                sea cómodo, práctico y con acabados de nivel profesional.
+              </p>
+            </div>
+          </div>
+
+          <div class="nectar-card">
+            <!-- 1. Imagen de fondo -->
+            <div class="card-image-container">
+              <img
+                src="../../resources/nectar_taller.jpeg"
+                alt="Taza artesanal de barro"
+              />
+            </div>
+
+            <!-- 2. Capa oscura semitransparente (aparece en hover para mejorar la lectura del texto) -->
+            <div class="card-overlay"></div>
+
+            <!-- 3. Contenido (Texto y pie de tarjeta ocultos por defecto, visibles en hover) -->
+            <div class="card-content">
+              <span class="card-category">Hogar</span>
+              <h3 class="card-title">Decoradas</h3>
+              <p class="card-description">
+                Si buscas una pieza única sin tener que tomar el pincel, explora
+                nuestra colección de cerámica. Cada pieza está pintada a mano y
+                detallada con dedicación. Diseños originales perfectos para dar
+                un toque artístico a tu hogar o hacer un regalo memorable y
+                lleno de alma.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="site-footer"></div>
+  </body>
+</html>

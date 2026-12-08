@@ -1,0 +1,84 @@
+/* Contenedor general que centra todo el bloque Hero en la pantalla */
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 55px 0; /* Respiro superior e inferior controlado */
+}
+
+/* Contenedor de dos columnas (Imagen izquierda + Texto derecha) */
+.hero-coment-container {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch; /* Hace que ambas columnas tengan la misma altura */
+  justify-content: center;
+  width: 95%; /* Antes era 90% (ocupa más espacio horizontal) */
+  max-width: 1400px; /* Aumenta de 1100px a 1350px para hacerla más ancha */
+  min-height: 75vh;
+}
+
+/* Columna Izquierda: Imagen con bordes redondeados solo a la izquierda */
+.hero-grid {
+  display: flex;
+  width: 50%;
+  border-radius: 15px 0 0 15px;
+  overflow: hidden; /* Corta la imagen para adaptarla al radio de los bordes */
+}
+
+.hero-imagen {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover; /* Evita que la foto se deforme o se vea estirada */
+}
+
+/* Columna Derecha: Tarjeta de contenido con fondo crema y bordes redondeados a la derecha */
+.hero-coment-grid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  background-color: var(--color-bg);
+  border-radius: 0 15px 15px 0;
+  padding: 60px 40px; /* Aumentamos el padding interno para que respire más */
+}
+
+.hero-coment-descripcion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px; /* Separa un poco más los títulos, párrafos y el botón */
+  width: 100%;
+}
+
+/* Estilos del Botón */
+.btn-top {
+  background-color: var(--color-btn) ;
+  color: var(--color-bg);
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: var(--fuente-botones);
+  cursor: pointer;
+  border-radius: 30px;
+  transition:
+    background-color 0.4s ease,
+    transform 0.3s ease;
+}
+
+.btn-top:hover {
+  background-color: var(--color-btn-hover);
+  color: var(--color-bg);
+  transform: translateY(-2px);
+}

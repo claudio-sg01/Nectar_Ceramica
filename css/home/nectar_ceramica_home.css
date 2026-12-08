@@ -1,0 +1,80 @@
+:root {
+  /* Familias de fuentes */
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-botones: "Montserrat", sans-serif;
+  --fuente-textos: "Lora", serif;
+  --fuente-parrafos: "Inter", sans-serif;
+
+  /* Paleta de colores */
+  --color-bg: #f3eee6; /* Crema / Lino */
+  --color-text: #6b4e47; /* Barro Oscuro */
+  --color-texts: #c8b6a6; /* Arena / Texto secundario */
+  --color-accent: #ddaa97; /* Melocotón / Terracota */
+  --color-accents: #cfb687; /* Dorado artesanal / Mostaza suave */
+  --color-extra: #1a1a1a; /* Negro neutro de alto contraste */
+  --color: #e0e0e0;
+  --color-btn: #6b3e2b;
+  --color-btn-hover: #4d2a1d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-texts);
+}
+
+/* Línea divisoria */
+hr {
+  border: none;
+  height: 2px;
+  background-color: var(--color-text);
+  width: 70%;
+  margin: 5px 0;
+}
+
+/* Tipografías y textos generales */
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  color: #1a1a1a;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+p {
+  font-family: var(--fuente-parrafos);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333333;
+  width: 90%;
+  text-align: justify;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 2.2vw, 2.2rem); /* Escala de manera fluida */
+  width: 95%;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  padding: 8px 16px;
+  width: 80%;
+  color: #4d2a1d;
+  background-color: #e7d6c6;
+  border-radius: 12px;
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
